@@ -23,6 +23,7 @@ Outputs:
 Downwelling and upwelling irradiance profiles.
 
 
-OASIM operator in ufo 
+**OASIM operator in UFO **
+https://github.com/JCSDA-internal/ufo/tree/develop/src/ufo/operators/oasim
 
 
