@@ -54,7 +54,7 @@ https://github.com/JCSDA-internal/oasim/blob/develop/src/oasim/
 **rlwn_mod.f90** was not in the initial package received from GMAO, and was added by me to derive the water leaving radiance 
 
 
-**OASIM operator in UFO **
+**OASIM Operator in UFO**
 
 <img width="636" alt="image" src="https://github.com/user-attachments/assets/9bda99a7-ea2a-4275-a05f-ca2d35c6d546" />
 
