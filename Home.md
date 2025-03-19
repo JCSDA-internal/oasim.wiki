@@ -22,9 +22,13 @@ Wind speed (affecting surface waves and light reflection/refraction).
 Outputs:
 Downwelling and upwelling irradiance profiles.
 
+
 **Irradiance Pathways in OASIM**
 
+Ed is direct downwelling irradiance, Es is diffuse downwelling. ρ surface reflectance, Eu is diffuse upwelling irradiance, and Lw N is normalized water-leaving radiance. All irradiances and radiances are spectrally resolved at 25 nm for Ed , Es , and Eu . and 1 nm for Lw N.
+
 <img width="645" alt="image" src="https://github.com/user-attachments/assets/91c45a4f-bff6-4952-8fc8-277d4175e2ee" />
+
 
 **Optical Properties of Ocean Constituents**
 
