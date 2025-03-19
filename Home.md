@@ -22,6 +22,20 @@ Wind speed (affecting surface waves and light reflection/refraction).
 Outputs:
 Downwelling and upwelling irradiance profiles.
 
+**Irradiance Pathways in OASIM**
+<img width="645" alt="image" src="https://github.com/user-attachments/assets/91c45a4f-bff6-4952-8fc8-277d4175e2ee" />
+
+** Optical Properties of Ocean Constituents **
+
+Optical Properties of Ocean Constituents Included in OASIM as look up tables with 25 nm resolution
+
+<img width="907" alt="image" src="https://github.com/user-attachments/assets/3e25a771-e7bd-4bf7-a940-cb78a31cd584" />
+
+
+**Structure of OASIM**
+<img width="824" alt="image" src="https://github.com/user-attachments/assets/a0733c1f-380a-4a52-bda0-a484a1d02878" />
+
+
 all the scripts for running OASIM model are located at 
 
 https://github.com/JCSDA-internal/oasim/blob/develop/src/oasim/
