@@ -23,9 +23,10 @@ Outputs:
 Downwelling and upwelling irradiance profiles.
 
 **Irradiance Pathways in OASIM**
+
 <img width="645" alt="image" src="https://github.com/user-attachments/assets/91c45a4f-bff6-4952-8fc8-277d4175e2ee" />
 
-** Optical Properties of Ocean Constituents **
+**Optical Properties of Ocean Constituents**
 
 Optical Properties of Ocean Constituents Included in OASIM as look up tables with 25 nm resolution
 
